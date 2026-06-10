@@ -98,7 +98,6 @@ def book_ticket(tickets):
         except ValueError:
             print("\nSố ghế phải là số nguyên. Vui lòng nhập lại.")
 
-    # Tạo tuple cho seat và thêm dictionary mới vào list
     new_ticket = {
         "ticket_id": ticket_id,
         "buyer_name": buyer_name,
